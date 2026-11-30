@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-29",
+  "checked_on": "2026-11-30",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -4176,12 +4176,12 @@
       "github": {
         "description": "Comprehensive learning repository and documentation hub for the 81-lecture Microsoft Power BI Data Analysis Diploma by Eng. Essam Elsayed (MCT). Includes organized datasets, Power Query M code cheatsheet, and real-world case studies.",
         "updated_at": "2026-11-11T21:57:16Z",
-        "pushed_at": "2026-11-25T17:02:20Z",
+        "pushed_at": "2026-11-29T18:14:54Z",
         "homepage": "https://www.youtube.com/playlist?list=PLkYJ59mAhUsMbZQ4AmBmGt0EEyrTrg5mX",
         "default_branch": "main",
         "readme_excerpt": "[](https://www.youtube.com/@EssamMCT) [](CURRICULUM.md) [](https://powerbi.microsoft.com/desktop/) [](MLANGUAGECHEATSHEET.md)",
-        "readme_sha": "908cb4eb969ea4307f8197af39bbada4515c7b39",
-        "fingerprint": "2026-11-25T17:02:20Z"
+        "readme_sha": "04d0d1f42eb0b60205d7b025252cf0bb983e2158",
+        "fingerprint": "2026-11-29T18:14:54Z"
       },
       "auto_generated": false,
       "featured": true
