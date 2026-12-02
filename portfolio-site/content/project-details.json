@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-02",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -2091,7 +2091,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 19610,
+          "size": 21540,
           "url": "https://github.com/Sohila-Khaled-Abbas/Global-Billionaire-Wealth-2026/blob/main/README.md"
         }
       ],
@@ -2103,12 +2103,12 @@
       "github": {
         "description": "Macroeconomic analytics & Power BI semantic model (PBIP/TMDL) dissecting $19.64T in global billionaire wealth across 3,384 fortunes and 80 nations vs. national GDP.",
         "updated_at": "2026-11-16T18:43:53Z",
-        "pushed_at": "2026-11-20T23:18:40Z",
+        "pushed_at": "2026-12-02T01:00:39Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An enterprise-grade Power BI dimensional model (PBIP / TMDL) evaluating $19.64 Trillion in private wealth across 3,384 fortunes and 80 sovereign economies.",
-        "readme_sha": "5fdf5f16bf98cbb4c56dce19b5d91a39f1836839",
-        "fingerprint": "2026-11-20T23:18:40Z"
+        "readme_sha": "73468d332fed3f5ba6764c3f072f377643aa7f41",
+        "fingerprint": "2026-12-02T01:00:39Z"
       }
     },
     {
@@ -4981,12 +4981,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-11-30T11:49:04Z",
+        "pushed_at": "2026-12-01T19:30:15Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-11-30T11:49:04Z"
+        "fingerprint": "2026-12-01T19:30:15Z"
       }
     },
     {
@@ -5285,7 +5285,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 9075,
+          "size": 11059,
           "url": "https://github.com/Sohila-Khaled-Abbas/Superstore-Dashboard/blob/main/README.md"
         }
       ],
@@ -5297,12 +5297,12 @@
       "github": {
         "description": "Power BI Superstore dashboard exploring sales, profitability, products, customers, and shipping",
         "updated_at": "2026-12-01T01:07:40Z",
-        "pushed_at": "2026-12-01T01:02:49Z",
+        "pushed_at": "2026-12-01T18:58:21Z",
         "homepage": "https://app.powerbi.com/view?r=eyJrIjoiMGM4MzYxZTktNjdmYS00MDM1LWIwZjItYzUzOGYxNjhjZDQ2IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9",
         "default_branch": "main",
         "readme_excerpt": "[](https://app.powerbi.com/view?r=eyJrIjoiMGM4MzYxZTktNjdmYS00MDM1LWIwZjItYzUzOGYxNjhjZDQ2IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9) [](https://github.com/Sohila-Khaled-Abbas/Superstore-Dashboard/actions/workflows/validate-project.yml) [](#project-contents)",
-        "readme_sha": "f6c70aca6b29e927d146f7a9a8f75f76916b755c",
-        "fingerprint": "2026-12-01T01:02:49Z"
+        "readme_sha": "af895e0981f57a19f4eb54ed505d38f924babc2c",
+        "fingerprint": "2026-12-01T18:58:21Z"
       }
     },
     {
