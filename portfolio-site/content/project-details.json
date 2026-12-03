@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-03",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -359,12 +359,12 @@
       "github": {
         "description": "An end-to-end data engineering and analytics project analyzing historical Apple Inc. (AAPL) stock market data up to the present day, to extract actionable business insights and investment strategies.",
         "updated_at": "2026-11-12T03:44:33Z",
-        "pushed_at": "2026-12-01T10:27:33Z",
+        "pushed_at": "2026-12-02T17:17:19Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An end-to-end financial analytics and data engineering system spanning 1980–present.",
         "readme_sha": "3e47085f3649438762949859c956db40b1f6caf7",
-        "fingerprint": "2026-12-01T10:27:33Z"
+        "fingerprint": "2026-12-02T17:17:19Z"
       }
     },
     {
@@ -2103,12 +2103,12 @@
       "github": {
         "description": "Macroeconomic analytics & Power BI semantic model (PBIP/TMDL) dissecting $19.64T in global billionaire wealth across 3,384 fortunes and 80 nations vs. national GDP.",
         "updated_at": "2026-11-16T18:43:53Z",
-        "pushed_at": "2026-12-02T01:00:39Z",
+        "pushed_at": "2026-12-02T23:57:50Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An enterprise-grade Power BI dimensional model (PBIP / TMDL) evaluating $19.64 Trillion in private wealth across 3,384 fortunes and 80 sovereign economies.",
         "readme_sha": "73468d332fed3f5ba6764c3f072f377643aa7f41",
-        "fingerprint": "2026-12-02T01:00:39Z"
+        "fingerprint": "2026-12-02T23:57:50Z"
       }
     },
     {
@@ -4981,12 +4981,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-01T19:30:15Z",
+        "pushed_at": "2026-12-03T00:39:25Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-01T19:30:15Z"
+        "fingerprint": "2026-12-03T00:39:25Z"
       }
     },
     {
@@ -5296,7 +5296,7 @@
       "auto_generated": true,
       "github": {
         "description": "Power BI Superstore dashboard exploring sales, profitability, products, customers, and shipping",
-        "updated_at": "2026-12-01T01:07:40Z",
+        "updated_at": "2026-12-03T02:05:04Z",
         "pushed_at": "2026-12-01T18:58:21Z",
         "homepage": "https://app.powerbi.com/view?r=eyJrIjoiMGM4MzYxZTktNjdmYS00MDM1LWIwZjItYzUzOGYxNjhjZDQ2IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9",
         "default_branch": "main",
