@@ -604,6 +604,48 @@
       }
     },
     {
+      "repo": "CRM_Sales_Opportunities",
+      "title": "CRM Sales Opportunities: B2B Sales Pipeline Analysis",
+      "summary": "End-to-end Power BI project built on an Access database: Power Query ETL, a star schema, 19 DAX measures and a four-page 4K report, version-controlled as a PBIP.",
+      "technologies": [
+        "DAX",
+        "business-intelligence",
+        "data-analysis",
+        "data-analytics",
+        "data-modeling",
+        "data-visualization",
+        "dax",
+        "etl"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 21779,
+          "url": "https://github.com/Sohila-Khaled-Abbas/CRM_Sales_Opportunities/blob/main/README.md"
+        }
+      ],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/CRM_Sales_Opportunities",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/CRM_Sales_Opportunities/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "End-to-end Power BI project built on an Access database: Power Query ETL, a star schema, 19 DAX measures and a four-page 4K report, version-controlled as a PBIP.",
+        "updated_at": "2026-12-06T16:25:11Z",
+        "pushed_at": "2026-12-06T16:17:06Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "A four-page Power BI report that takes a B2B sales pipeline from a Microsoft Access database to a decision surface a sales manager can use: where the pipeline is stuck, how fast deals move, who is closing, and which accounts and products actually win.",
+        "readme_sha": "18c9495583e1bdc3c268b6a98365de52941c6754",
+        "fingerprint": "2026-12-06T16:17:06Z"
+      }
+    },
+    {
       "repo": "customer-360-banking-etl",
       "title": "Customer 360 — Banking ETL Pipeline",
       "summary": "A multi-source ETL pipeline that consolidates banking, ATM, and credit card data into a single Customer 360 golden record, enforcing a strict three-rule exception matrix to quarantine non-conforming records before they reach the data warehouse.",
@@ -4981,12 +5023,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-05T10:52:25Z",
+        "pushed_at": "2026-12-06T10:31:15Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-05T10:52:25Z"
+        "fingerprint": "2026-12-06T10:31:15Z"
       }
     },
     {
