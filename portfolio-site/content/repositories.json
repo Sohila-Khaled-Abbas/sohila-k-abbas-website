@@ -1,6 +1,6 @@
 {
   "owner": "Sohila-Khaled-Abbas",
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "repositories": [
     {
       "id": 979615270,
@@ -1986,6 +1986,23 @@
       "parent_name": null
     },
     {
+      "id": 1490562228,
+      "name": "sakan_rental_analysis",
+      "url": "https://github.com/Sohila-Khaled-Abbas/sakan_rental_analysis",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "private": false,
+      "updated_at": "2026-12-09T23:24:36Z",
+      "pushed_at": "2026-12-09T23:31:25Z",
+      "default_branch": "main",
+      "homepage": null,
+      "parent_url": null,
+      "parent_name": null
+    },
+    {
       "id": 985744894,
       "name": "SMART-Supply-Chain-Insights-Dashboard",
       "url": "https://github.com/Sohila-Khaled-Abbas/SMART-Supply-Chain-Insights-Dashboard",
@@ -2065,8 +2082,8 @@
       "fork": false,
       "archived": false,
       "private": false,
-      "updated_at": "2026-11-25T17:26:22Z",
-      "pushed_at": "2026-11-25T17:26:22Z",
+      "updated_at": "2026-11-24T18:42:08Z",
+      "pushed_at": "2026-12-09T20:54:11Z",
       "default_branch": "main",
       "homepage": "https://sohila-khaled-abbas.vercel.app/",
       "parent_url": null,

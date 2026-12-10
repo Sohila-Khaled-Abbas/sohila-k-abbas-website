@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -4769,6 +4769,41 @@
       }
     },
     {
+      "repo": "sakan_rental_analysis",
+      "title": "Sakan Cairo Rental Market Exploratory Analysis (2025–2026)",
+      "summary": "Reproducible exploratory data analysis pipeline, statistical visualisations, interactive geospatial map, and executive data story for Sakan's 2027 Cairo expansion.",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 5772,
+          "url": "https://github.com/Sohila-Khaled-Abbas/sakan_rental_analysis/blob/main/README.md"
+        }
+      ],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/sakan_rental_analysis",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/sakan_rental_analysis/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "",
+        "updated_at": "2026-12-09T23:24:36Z",
+        "pushed_at": "2026-12-09T23:31:25Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "Reproducible exploratory data analysis pipeline, statistical visualisations, interactive geospatial map, and executive data story for Sakan's 2027 Cairo expansion.",
+        "readme_sha": "8ec1dfd3004c56d5b87ee34cede2f86e9aa9aaf5",
+        "fingerprint": "2026-12-09T23:31:25Z"
+      }
+    },
+    {
       "repo": "SMART-Supply-Chain-Insights-Dashboard",
       "title": "SMART Supply Chain Insights Dashboard",
       "summary": "A comprehensive end-to-end data analytics project using Python, Excel, and Power BI to extract actionable insights from complex supply chain data. This dashboard supports operational and strategic decision-making by visualizing key KPIs in logistics, fulfillment, sales, and fraud detection.",
@@ -5012,13 +5047,13 @@
       "old_portfolio": false,
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
-        "updated_at": "2026-11-25T17:26:22Z",
-        "pushed_at": "2026-11-25T17:26:22Z",
+        "updated_at": "2026-11-24T18:42:08Z",
+        "pushed_at": "2026-12-09T20:54:11Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-11-25T17:26:22Z"
+        "fingerprint": "2026-12-09T20:54:11Z"
       }
     },
     {
