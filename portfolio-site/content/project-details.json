@@ -359,12 +359,12 @@
       "github": {
         "description": "An end-to-end data engineering and analytics project analyzing historical Apple Inc. (AAPL) stock market data up to the present day, to extract actionable business insights and investment strategies.",
         "updated_at": "2026-11-12T03:44:33Z",
-        "pushed_at": "2026-12-10T10:12:28Z",
+        "pushed_at": "2026-12-11T11:25:45Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An end-to-end financial analytics and data engineering system spanning 1980–present.",
         "readme_sha": "3e47085f3649438762949859c956db40b1f6caf7",
-        "fingerprint": "2026-12-10T10:12:28Z"
+        "fingerprint": "2026-12-11T11:25:45Z"
       }
     },
     {
@@ -4117,6 +4117,35 @@
       }
     },
     {
+      "repo": "oracle-erp-bi",
+      "title": "Oracle Erp Bi",
+      "summary": "Explore the source and documentation for this public project.",
+      "technologies": [
+        "PLSQL"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/oracle-erp-bi",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/oracle-erp-bi/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "",
+        "updated_at": "2026-12-11T18:45:08Z",
+        "pushed_at": "2026-12-11T19:43:17Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "",
+        "readme_sha": null,
+        "fingerprint": "2026-12-11T19:43:17Z"
+      }
+    },
+    {
       "repo": "pixelfed-analytics-engineering",
       "title": "PixelFed Analytics Engineering",
       "summary": "Analytics Engineering Lakehouse, Multi-Format Ingestion Engine, and Power BI Semantic Model",
@@ -5118,12 +5147,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-10T09:33:27Z",
+        "pushed_at": "2026-12-11T03:24:34Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-10T09:33:27Z"
+        "fingerprint": "2026-12-11T03:24:34Z"
       }
     },
     {
@@ -5196,12 +5225,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-10T16:57:39Z",
+        "pushed_at": "2026-12-11T18:20:07Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-10T16:57:39Z"
+        "fingerprint": "2026-12-11T18:20:07Z"
       }
     },
     {
