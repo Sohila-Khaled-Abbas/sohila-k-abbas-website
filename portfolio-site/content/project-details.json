@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -359,12 +359,12 @@
       "github": {
         "description": "An end-to-end data engineering and analytics project analyzing historical Apple Inc. (AAPL) stock market data up to the present day, to extract actionable business insights and investment strategies.",
         "updated_at": "2026-11-12T03:44:33Z",
-        "pushed_at": "2026-12-09T06:29:39Z",
+        "pushed_at": "2026-12-10T10:12:28Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An end-to-end financial analytics and data engineering system spanning 1980–present.",
         "readme_sha": "3e47085f3649438762949859c956db40b1f6caf7",
-        "fingerprint": "2026-12-09T06:29:39Z"
+        "fingerprint": "2026-12-10T10:12:28Z"
       }
     },
     {
@@ -1045,6 +1045,41 @@
         "readme_excerpt": "Client: Tarek El-Sayed, VP of Operations, Dawaya Pharmacy Scope: Migration from legacy flat-file spreadsheet operations (flatsalesexport.csv) to a normalized Third Normal Form (3NF) PostgreSQL relational database, ETL data hygiene & migration, and executive SQL business intelligence reporting.",
         "readme_sha": "c5e9ffc174f106ccd76f4b769cafcd990a7df898",
         "fingerprint": "2026-12-09T16:42:31Z"
+      }
+    },
+    {
+      "repo": "dawaya-ab-forecast",
+      "title": "Dawaya Pharmacy — Checkout A/B Test & 12-Week Delivery Order Forecast",
+      "summary": "Statistical evaluation of Dawaya Pharmacy's 1-page checkout experiment and a 12-week daily and branch-weekly delivery order forecast (22 Nov 2026 – 13 Feb 2027).",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 6176,
+          "url": "https://github.com/Sohila-Khaled-Abbas/dawaya-ab-forecast/blob/main/README.md"
+        }
+      ],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/dawaya-ab-forecast",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/dawaya-ab-forecast/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "",
+        "updated_at": "2026-12-10T13:10:57Z",
+        "pushed_at": "2026-12-10T13:10:53Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "Statistical evaluation of Dawaya Pharmacy's 1-page checkout experiment and a 12-week daily and branch-weekly delivery order forecast (22 Nov 2026 – 13 Feb 2027).",
+        "readme_sha": "29857d6648467de06fa6164ed96c758e5a5e74af",
+        "fingerprint": "2026-12-10T13:10:53Z"
       }
     },
     {
@@ -4286,12 +4321,12 @@
       "github": {
         "description": "Comprehensive learning repository and documentation hub for the 81-lecture Microsoft Power BI Data Analysis Diploma by Eng. Essam Elsayed (MCT). Includes organized datasets, Power Query M code cheatsheet, and real-world case studies.",
         "updated_at": "2026-11-11T21:57:16Z",
-        "pushed_at": "2026-12-07T00:02:40Z",
+        "pushed_at": "2026-12-10T22:19:16Z",
         "homepage": "https://www.youtube.com/playlist?list=PLkYJ59mAhUsMbZQ4AmBmGt0EEyrTrg5mX",
         "default_branch": "main",
         "readme_excerpt": "[](https://www.youtube.com/@EssamMCT) [](CURRICULUM.md) [](https://powerbi.microsoft.com/desktop/) [](MLANGUAGECHEATSHEET.md)",
         "readme_sha": "04d0d1f42eb0b60205d7b025252cf0bb983e2158",
-        "fingerprint": "2026-12-07T00:02:40Z"
+        "fingerprint": "2026-12-10T22:19:16Z"
       },
       "auto_generated": false,
       "featured": true
@@ -4487,6 +4522,41 @@
         "readme_excerpt": "From a first function to a reliable data pipeline. A practical Python learning lab for Sohila Khaled Abbas, connecting existing SQL, Power BI, Power Query, n8n, and analytics-engineering experience to stronger Python foundations and reusable tools.",
         "readme_sha": "bb97939f17e0142efdfac977712a990389e17779",
         "fingerprint": "2026-11-01T17:28:49Z"
+      }
+    },
+    {
+      "repo": "raqmi-end-to-end-analytics",
+      "title": "Raqmi Electronics 2026 — End-to-End Operations & Commercial Analytics",
+      "summary": "End-to-end data cleaning, PostgreSQL warehousing, Python statistical analysis and forecasting, Power BI dashboarding, and executive storytelling case study built for Yasmine El Sayed, Chief Operating Officer at Raqmi Electronics.",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 17478,
+          "url": "https://github.com/Sohila-Khaled-Abbas/raqmi-end-to-end-analytics/blob/main/README.md"
+        }
+      ],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/raqmi-end-to-end-analytics",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/raqmi-end-to-end-analytics/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "",
+        "updated_at": "2026-12-10T17:26:25Z",
+        "pushed_at": "2026-12-10T17:27:47Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "End-to-end data cleaning, PostgreSQL warehousing, Python statistical analysis and forecasting, Power BI dashboarding, and executive storytelling case study built for Yasmine El Sayed, Chief Operating Officer at Raqmi Electronics.",
+        "readme_sha": "5818d16b3d7a872c6f59e28ca4c9dc45ff6930bd",
+        "fingerprint": "2026-12-10T17:27:47Z"
       }
     },
     {
@@ -5048,12 +5118,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-09T20:54:11Z",
+        "pushed_at": "2026-12-10T09:33:27Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-09T20:54:11Z"
+        "fingerprint": "2026-12-10T09:33:27Z"
       }
     },
     {
@@ -5126,12 +5196,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-09T15:01:39Z",
+        "pushed_at": "2026-12-10T16:57:39Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-09T15:01:39Z"
+        "fingerprint": "2026-12-10T16:57:39Z"
       }
     },
     {
