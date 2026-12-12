@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-12",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -4137,12 +4137,12 @@
       "github": {
         "description": "",
         "updated_at": "2026-12-11T18:45:08Z",
-        "pushed_at": "2026-12-11T19:43:17Z",
+        "pushed_at": "2026-12-11T22:01:37Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "",
         "readme_sha": null,
-        "fingerprint": "2026-12-11T19:43:17Z"
+        "fingerprint": "2026-12-11T22:01:37Z"
       }
     },
     {
@@ -5147,12 +5147,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-11T03:24:34Z",
+        "pushed_at": "2026-12-11T20:50:09Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-11T03:24:34Z"
+        "fingerprint": "2026-12-11T20:50:09Z"
       }
     },
     {
