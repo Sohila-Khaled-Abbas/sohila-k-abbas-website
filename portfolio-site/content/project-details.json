@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-15",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -10,6 +10,11 @@
     "learning_in_public": [
       "python-learning-roadmap",
       "forward-deployed-engineer-roadmap"
+    ],
+    "latest_updates": [
+      "healthcare-analytics-dashboard",
+      "customer-segmentation-clustering",
+      "Social-Media-Advertising-Dashboard"
     ]
   },
   "projects": [
@@ -792,7 +797,7 @@
     {
       "repo": "customer-segmentation-clustering",
       "title": "Customer Segmentation & Clustering — Full BI Project",
-      "summary": "This project demonstrates a full end-to-end data analytics pipeline: from raw e-commerce customer data → ETL → clustering → star schema → advanced SQL (CTEs & window functions) → Power BI storytelling dashboard → interactive Streamlit web app → secure Flask REST API.",
+      "summary": "Explores the Mall Customers learning dataset with Python data preparation, PostgreSQL modeling, K-Means clustering, SQL analysis, and a Streamlit dashboard. The clusters are exploratory, not validated customer personas.",
       "technologies": [
         "Power BI",
         "Python",
@@ -2402,7 +2407,7 @@
     {
       "repo": "healthcare-analytics-dashboard",
       "title": "Healthcare Analytics Dashboard",
-      "summary": "Interactive Power BI dashboard for analyzing hospital waitlists, patient demographics, and service trends.",
+      "summary": "An exploratory Power BI report comparing inpatient and outpatient waiting-list activity, specialties, age profiles, and waiting-time bands across 2018–2021.",
       "technologies": [
         "Power BI",
         "SQL",
@@ -4963,7 +4968,7 @@
     {
       "repo": "Social-Media-Advertising-Dashboard",
       "title": "Social Media Advertising Dashboard",
-      "summary": "Delivered a dashboard resolving ROI data issues and highlighting a 35% click contribution from top channels.",
+      "summary": "A Python notebook and Power BI report exploring campaign, channel, audience, conversion, and ROI patterns.",
       "technologies": [
         "Power BI",
         "Python",

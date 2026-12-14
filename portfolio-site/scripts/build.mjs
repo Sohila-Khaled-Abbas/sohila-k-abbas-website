@@ -73,7 +73,7 @@ const descriptions={
 };
 const byRepo=new Map(Object.values(cases).map(c=>[c.repo,c]));
 const casesByRepo=Object.fromEntries(byRepo);
-const ordered=workRepositories.map(r=>({...r,category:category(r)})).sort((a,b)=>Number(byRepo.has(b.name))-Number(byRepo.has(a.name))||Date.parse(b.updated_at)-Date.parse(a.updated_at));
+const ordered=workRepositories.map(r=>({...r,category:category(r)})).sort((a,b)=>Number(byRepo.has(b.name))-Number(byRepo.has(a.name))||Date.parse(b.pushed_at||b.updated_at)-Date.parse(a.pushed_at||a.updated_at));
 const repoCard=r=>directoryCard(r,projectDetailsByRepo.get(r.name),reportByRepo.get(r.name),projectStatus,categories,byRepo.has(r.name));
 function work(){
  const featuredRepos=(homeSections.featured||[]).filter(repo=>ordered.some(item=>item.name===repo)).slice(0,3);

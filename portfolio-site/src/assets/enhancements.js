@@ -4,7 +4,7 @@
 // Content remains visible when motion is reduced or IntersectionObserver is unavailable.
 const revealPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 const revealTargets = [...document.querySelectorAll(
-  '.editorial-hero-copy, .editorial-hero-visual, .editorial-service-list > li, .editorial-case-card, .studio-spotlight-grid > .studio-project-card, .editorial-method-grid > article, .editorial-experience-item, .editorial-contact-section'
+  '.editorial-hero-copy, .editorial-hero-visual, .editorial-service-list > li, .editorial-case-card, .studio-spotlight-grid > .studio-project-card, .latest-project-card, .editorial-method-grid > article, .editorial-experience-item, .editorial-contact-section'
 )];
 let revealObserver;
 function syncPortfolioReveal() {
