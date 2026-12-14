@@ -151,21 +151,18 @@ for(const report of hiddenDashboardRecords){
 }
 assert(home.includes('data-featured-case="fmcg-sales-churn-drop-analysis-powerbi"')&&home.includes('data-featured-case="SMART-Supply-Chain-Insights-Dashboard"')&&home.includes('data-featured-case="Wuzzuf-Job-Market-Analysis"'),'Keep the current Home featured case studies unchanged');
 
-assert(home.includes('BI Developer &amp; Data Analyst.')&&home.includes('Clearer decisions from data.'),'Homepage must lead with the recruiter-focused BI Developer and Data Analyst proposition.');
-assert(home.includes('500K+ order lines')&&home.includes('47K+ orders')&&home.includes('70K+ retailers'),'Homepage must show verified B2B retail proof.');
-assert(home.includes('Role focus: BI reporting')&&home.includes('Power BI')&&home.includes('Data modeling'),'Homepage must explain the services recruiters can hire for.');
-assert(home.includes('Open to remote roles')&&home.includes('Cairo, Egypt · UTC+2')&&home.includes('ET overlap')&&home.includes('English: Excellent'),'Homepage must show remote availability, Cairo timezone, ET overlap, and English level.');
-assert(home.includes('Copy email')&&home.includes('href="/resume/"')&&home.includes('href="mailto:'+profile.email+'"')&&home.includes('Email me')&&home.includes('LinkedIn')&&home.includes('GitHub'),'Homepage must expose resume, direct email, and professional proof links.');
+assert(home.includes('I turn data')&&home.includes('into <em>decisions.</em>'),'Homepage must lead with the current data-to-decisions proposition.');
+assert(home.includes('500K+')&&home.includes('47K+')&&home.includes('70K+'),'Homepage must show the verified B2B retail proof points.');
+assert(home.includes('Power BI dashboards')&&home.includes('KPI definitions')&&home.includes('data modeling')&&home.includes('Power Query'),'Homepage must describe its BI reporting and data-modeling services.');
+assert(home.includes('Available for remote freelance BI projects')&&home.includes('Egypt')&&!home.includes('Damietta'),'Homepage must show remote availability and Egypt as the location.');
+assert(home.includes('Copy email')&&home.includes('href="/resume/"')&&home.includes('href="mailto:'+profile.email+'"')&&home.includes('LinkedIn')&&home.includes('GitHub'),'Homepage must expose the resume, direct email, and professional links.');
 const heroButtonPosition=home.indexOf('class="hero-actions editorial-hero-actions"');
 const heroLeadPosition=home.indexOf('class="editorial-hero-lead"');
-assert(heroButtonPosition>home.indexOf('id="hero-title"')&&heroLeadPosition>heroButtonPosition,'Resume, case-study, and email buttons must sit directly below the homepage headline and before the intro.');
-const homeOrder=['id="hero-title"','id="capabilities"','id="case-studies"','id="approach"','id="experience-summary"','id="home-contact"'].map(marker=>home.indexOf(marker));
-assert(homeOrder.every(position=>position>=0)&&homeOrder.every((position,index)=>index===0||homeOrder[index-1]<position),'Homepage must follow identity → disciplines → case studies → approach → experience → contact.');
-assert(home.includes('Damietta, Egypt')&&home.includes('Open to remote roles'),'Homepage must identify location and remote availability.');
-assert(home.includes('See case studies')&&home.includes('href="/work/#case-studies"'),'Homepage must offer the case-study CTA directly below the headline.');
-assert(home.includes('href="/contact/"'),'Homepage must retain a direct Contact route.');
-assert(home.includes('View resume')&&home.includes('href="/resume/"'),'Homepage must offer a direct resume button.');
-for(const term of ['Power BI','SQL','DAX','data modeling','Power Query','Analytics Engineer'])assert(home.includes(term),'Homepage is missing the verified discipline '+term);
+assert(heroLeadPosition>home.indexOf('id="hero-title"')&&heroButtonPosition>heroLeadPosition,'The project actions must follow the headline and lead paragraph.');
+const homeOrder=['id="hero-title"','id="capabilities"','id="case-studies"','id="latest-projects"','id="approach"','id="experience-summary"','id="home-contact"'].map(marker=>home.indexOf(marker));
+assert(homeOrder.every(position=>position>=0)&&homeOrder.every((position,index)=>index===0||homeOrder[index-1]<position),'Homepage must place recent projects after case studies and before approach, experience, and contact.');
+assert(home.includes('Discuss your project')&&home.includes('Explore selected work')&&home.includes('href="/work/#case-studies"'),'Homepage must offer direct project inquiry and selected-work actions.');
+assert(home.includes('href="/contact/#business-inquiry"')&&home.includes('href="/resume/"')&&home.includes('View full resume'),'Homepage must link to the inquiry form and resume.');
 assert(!home.includes('Work with me')&&!home.includes('Fixed quote')&&!home.includes('You send your data or problem.'),'Homepage must not read as a freelance-services funnel.');
 assert(!home.includes('Data Tea')&&!home.includes('LEARNING IN PUBLIC')&&!home.includes('roadmap'),'Retired learning/community material must not appear on the homepage.');
 assert(!home.includes('class="home-testimonial-card"')&&!home.includes('data-motion-toggle'),'Decorative testimonial counters and obsolete motion controls must not be reintroduced.');
