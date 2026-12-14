@@ -1,5 +1,41 @@
 'use strict';
 
+// Subtle portfolio reveals and a small case-study choreography.
+// Content remains visible when motion is reduced or IntersectionObserver is unavailable.
+const revealPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+const revealTargets = [...document.querySelectorAll(
+  '.editorial-hero-copy, .editorial-hero-portrait, .editorial-case-card, .studio-spotlight-grid > .studio-project-card, .editorial-method-grid > article, .editorial-experience-item'
+)];
+let revealObserver;
+function syncPortfolioReveal() {
+  revealObserver?.disconnect();
+  if (revealPreference.matches || !('IntersectionObserver' in window) || !revealTargets.length) {
+    document.documentElement.classList.remove('motion-reveal-enabled');
+    revealTargets.forEach(target => {
+      target.classList.add('motion-visible');
+      target.removeAttribute('data-motion-reveal');
+      target.style.removeProperty('--motion-delay');
+    });
+    return;
+  }
+  document.documentElement.classList.add('motion-reveal-enabled');
+  revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('motion-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+  revealTargets.forEach((target, index) => {
+    target.dataset.motionReveal = '';
+    target.classList.remove('motion-visible');
+    target.style.setProperty('--motion-delay', Math.min(index * 55, 220) + 'ms');
+    revealObserver.observe(target);
+  });
+}
+syncPortfolioReveal();
+revealPreference.addEventListener('change', syncPortfolioReveal);
+
 // Animation stays optional and follows the visitor's operating-system preference.
 const motionControl = document.querySelector('[data-motion-toggle]');
 if (motionControl) {
