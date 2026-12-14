@@ -131,12 +131,5 @@
     "I’m a freelance BI Developer and Data Analyst based in Egypt. I help teams turn business questions and scattered source data into dependable Power BI reporting, with clear KPI definitions, SQL, data modeling, and a handover people can maintain.",
     "My experience includes freelance BI development and a remote applied machine-learning internship. Alongside that work, I build independent case studies that document data provenance, preparation, modeling decisions, reporting, and limitations."
   ],
-  "education": [
-    {
-      "degree": "B.Sc. Agriculture Sciences",
-      "field": "Horticulture & Landscaping",
-      "institution": "Damietta University",
-      "year": "2024"
-    }
-  ]
+  "education": []
 }

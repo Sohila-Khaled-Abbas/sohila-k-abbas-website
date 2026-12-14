@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-10-30",
+  "checked_on": "2026-12-15",
   "reports": [
     {
       "repo": "SMART-Supply-Chain-Insights-Dashboard",
@@ -136,7 +136,7 @@
     {
       "repo": "healthcare-analytics-dashboard",
       "title": "Healthcare Analytics",
-      "description": "Patient visits, operational trends, and a detailed view of healthcare activity.",
+      "description": "Inpatient and outpatient waiting-list activity, specialties, age profiles, and wait-time bands across 2018–2021. This descriptive report does not evaluate clinical outcomes.",
       "format": "Power BI",
       "live": {
         "url": "https://app.powerbi.com/view?r=eyJrIjoiNDI1ODE0MmYtODk0YS00ZjcxLTgwZTgtODM1NzA0NThjZjEwIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9",
@@ -145,13 +145,13 @@
       "images": [
         {
           "src": "/previews/healthcare-summary.webp",
-          "alt": "Healthcare Analytics — Healthcare summary",
-          "caption": "Healthcare summary"
+          "alt": "Healthcare Analytics — Waiting-list summary",
+          "caption": "Waiting-list summary"
         },
         {
           "src": "/previews/healthcare-detail.webp",
-          "alt": "Healthcare Analytics — Detailed patient view",
-          "caption": "Detailed patient view"
+          "alt": "Healthcare Analytics — Waiting-time detail view",
+          "caption": "Waiting-time detail"
         }
       ],
       "files": [

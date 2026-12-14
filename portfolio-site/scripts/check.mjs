@@ -63,7 +63,7 @@ const files=await walk(out);
 const htmlFiles=files.filter(file=>file.endsWith('.html'));
 const documents=new Map(await Promise.all(htmlFiles.map(async file=>[file,await fs.readFile(file,'utf8')])));
 const manifest=JSON.parse(await fs.readFile(path.join(out,'site-manifest.json'),'utf8'));
-assert.equal(manifest.dashboardCount,reports.length,'Generated site manifest must count only visible dashboards');
+assert.equal(manifest.dashboardCount,reports.length+1,'Generated site manifest must count report-backed dashboards and the source-only workflow');
 for(const repo of hiddenDashboardRepos){
   assert(!manifest.pages.includes('/dashboards/'+repo+'/'),'Hidden dashboard route must not enter the generated route manifest: '+repo);
   assert(!manifest.pages.includes('/projects/'+repo+'/'),'Hidden project story route must not enter the generated route manifest: '+repo);
@@ -298,7 +298,14 @@ assert(resumeHtml&&resumeHtml.includes('Print / save as PDF'),'Public resume rou
 assert(resumeHtml.includes(profile.email)&&resumeHtml.includes(profile.linkedin)&&resumeHtml.includes(profile.github),'Resume must retain approved professional contact links.');
 assert(resumeHtml.includes('Open to remote employee roles'),'Resume must indicate target work arrangement.');
 const dashboardHtml=documents.get(path.join(out,'dashboards/index.html'));
-assert(dashboardHtml.includes(reports.length+' reporting projects'),'Dashboard gallery count must match the visible report set');
+const dashboardCards=[...dashboardHtml.matchAll(/<article class="dashboard-card/g)];
+assert.equal(dashboardCards.length,reports.length+1,'Dashboard gallery must contain the visible reports and one source-only workflow');
+assert(dashboardHtml.includes((reports.length+1)+' projects'),'Dashboard gallery count must match visible cards');
+const workflowCard=dashboardHtml.match(/<article class="dashboard-card dashboard-workflow-card"[\s\S]*?<\/article>/)?.[0]||'';
+assert(workflowCard.includes('data-source-only-workflow')&&workflowCard.includes('Source-only workflow preview'),'Customer Segmentation must appear as a clearly labeled source-only workflow');
+assert(workflowCard.includes('data-access="files"')&&workflowCard.includes('data-has-images="false"'),'Source-only workflow must use the project-files filter without claiming an image or live report');
+assert(workflowCard.includes('streamlit/app.py')&&workflowCard.includes('README'),'Source-only workflow must link to its README and Streamlit source.');
+assert(!workflowCard.includes('data-load-report')&&!workflowCard.includes('<img'),'Source-only workflow must not imply a hosted app or dashboard screenshot.');
 for(const report of hiddenDashboardRecords)assert(!dashboardHtml.includes(report.title),'Hidden project must not appear in the dashboard gallery or global search: '+report.repo);
 assert(dashboardHtml.includes('dashboard-preview-figure')&&dashboardHtml.includes('data-lightbox'),'Dashboard gallery must have captions and full-size, accessible preview links.');
 assert(dashboardHtml.includes('Saved report view'),'Dashboard preview must distinguish a screenshot from a live report.');
@@ -312,6 +319,15 @@ for(const imageTag of dashboardCoverTags.slice(0,2)){
 for(const imageTag of dashboardCoverTags.slice(2))assert(imageTag.includes('loading="lazy"')&&imageTag.includes('width="')&&imageTag.includes('height="'),'Below-the-fold Dashboard previews must remain lazy while reserving their dimensions.');
 
 const aboutHtml=documents.get(path.join(out,'about/index.html'));
+for(const pageHtml of [aboutHtml,resumeHtml]){
+  assert(!pageHtml.includes('B.Sc. Agriculture Sciences')&&!pageHtml.includes('Horticulture &amp; Landscaping')&&!pageHtml.includes('Damietta University'),'Removed education details must not appear on About or Resume.');
+  assert(!pageHtml.includes('>EDUCATION<')&&!pageHtml.includes('>Education</h2>'),'About and Resume must omit the empty Education section.');
+}
+const workHtml=documents.get(path.join(out,'work/index.html'));
+assert(workHtml.includes('id="latest-projects"')&&workHtml.includes('data-latest-project'),'Work must show the dated recent-project row.');
+assert(workHtml.indexOf('id="latest-projects"')<workHtml.indexOf('data-repo-tools'),'Recent projects must appear before the full collection.');
+assert(workHtml.includes('data-updated="2026-12-14T16:50:16Z"'),'Work cards must sort on the latest repository push date.');
+assert(workHtml.includes('<time datetime="2026-12-14T16:50:16Z">14 DEC 2026</time>'),'Recent-project dates must use the latest repository push.');
 for(const report of hiddenDashboardRecords){
   assert(!aboutHtml.includes('href="/dashboards/'+report.repo+'/'),'About page must not link to hidden dashboard route: '+report.repo);
   assert(!aboutHtml.includes('href="/projects/'+report.repo+'/'),'About page must not link to hidden project route: '+report.repo);

@@ -799,25 +799,31 @@
       "title": "Customer Segmentation & Clustering — Full BI Project",
       "summary": "Explores the Mall Customers learning dataset with Python data preparation, PostgreSQL modeling, K-Means clustering, SQL analysis, and a Streamlit dashboard. The clusters are exploratory, not validated customer personas.",
       "technologies": [
-        "Power BI",
         "Python",
-        "SQL",
         "PostgreSQL",
-        "Pandas",
         "scikit-learn",
-        "Streamlit",
-        "Plotly",
-        "DAX"
+        "SQL",
+        "Streamlit"
       ],
-      "methods": [],
-      "flow": null,
+      "methods": [
+        "Validated and prepared the Mall Customers learning dataset with Python; the source CSV is downloaded separately.",
+        "Loaded cleaned customer records into a PostgreSQL model with gender and age-range dimensions and a customer fact table.",
+        "Assigned exploratory K-Means clusters after standardizing income and spending-score features, then enriched records with SQL window calculations.",
+        "Built Streamlit app source for filtering and exploring the results; no hosted application URL is published."
+      ],
+      "flow": [
+        "Validate · Python",
+        "Model · PostgreSQL",
+        "Cluster · K-Means + SQL",
+        "Explore · Streamlit"
+      ],
       "media": null,
       "live": null,
       "presentation": null,
       "files": [
         {
           "path": "README.md",
-          "size": 4741,
+          "size": 4854,
           "url": "https://github.com/Sohila-Khaled-Abbas/customer-segmentation-clustering/blob/main/README.md"
         },
         {
@@ -859,14 +865,14 @@
       "tree_sha": "94fd9a7cbbf67ae6bd1ec2cc9fb0d4562c5bd6ea",
       "old_portfolio": false,
       "github": {
-        "description": "This project demonstrates a full end-to-end data analytics pipeline: from raw e-commerce customer data → ETL → clustering → star schema → advanced SQL (CTEs & window functions) → Power BI storytelling dashboard → interactive Streamlit web app → secure Flask REST API. ",
+        "description": "A learning analytics pipeline using Python, PostgreSQL, K-Means, SQL analytics, and a Streamlit exploration dashboard.",
         "updated_at": "2025-06-24T17:23:19Z",
-        "pushed_at": "2025-06-24T17:23:15Z",
+        "pushed_at": "2026-12-14T16:09:28Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "A complete, production-ready analytics project to segment customers, discover actionable clusters, and deliver insights through Power BI, a Streamlit web app, and a Flask REST API — all powered by an advanced PostgreSQL backend with CTEs and window functions.",
-        "readme_sha": "355eb62eee8ee58bd4234dc9b234d18e46b96135",
-        "fingerprint": "2025-06-24T17:23:15Z"
+        "readme_excerpt": "A learning pipeline using Python, PostgreSQL, standardized K-Means, SQL analytics, and a Streamlit explorer. Clusters are exploratory, not validated customer personas.",
+        "readme_sha": "a60d0b40291a7295b1de0a048de051ee692d5f55",
+        "fingerprint": "2026-12-14T16:09:28Z"
       }
     },
     {
@@ -1523,12 +1529,12 @@
       "github": {
         "description": "Power BI dashboard analyzing emergency room data to improve decision-making. Features advanced DAX measures, insights into patient satisfaction, visit trends, and demographics. Includes interactive design with slicers and drill-throughs. Inspired by Abdelytics and Wecare designs, with PBIX, CSV, and documentation files.",
         "updated_at": "2024-12-02T12:02:27Z",
-        "pushed_at": "2024-12-02T12:02:24Z",
+        "pushed_at": "2026-12-14T16:08:30Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An interactive Power BI dashboard analyzing emergency room data to provide actionable insights for healthcare professionals.",
         "readme_sha": "38502b2fe1d2286440b526616a986f634a2e4237",
-        "fingerprint": "2024-12-02T12:02:24Z"
+        "fingerprint": "2026-12-14T16:08:30Z"
       }
     },
     {
@@ -2407,17 +2413,17 @@
     {
       "repo": "healthcare-analytics-dashboard",
       "title": "Healthcare Analytics Dashboard",
-      "summary": "An exploratory Power BI report comparing inpatient and outpatient waiting-list activity, specialties, age profiles, and waiting-time bands across 2018–2021.",
+      "summary": "A descriptive Power BI report comparing inpatient and outpatient waiting-list activity, specialties, age profiles, and wait-time bands across 2018–2021.",
       "technologies": [
         "Power BI",
         "SQL",
         "DAX"
       ],
       "methods": [
-        "Constructed an analytical model integrating patient admission, triage level, physician specialty, and wait time records.",
-        "Built custom DAX metrics to track average wait times, patient throughput, and department utilization rates.",
-        "Implemented conditional formatting and alert mechanisms to highlight departments exceeding maximum wait-time thresholds.",
-        "Designed a clean, accessibility-compliant user interface suited for clinical administrators."
+        "Prepared four annual inpatient and outpatient extracts (2018–2021) with the specialty mapping file in Power Query.",
+        "Compared waiting-list records by service type, specialty, age profile, and the wait-time bands supplied in the source data.",
+        "Summarized record volumes using the source Total field and preserved the source aggregation context.",
+        "Kept interpretation descriptive: the report does not establish causes of waiting-list changes or evaluate clinical outcomes."
       ],
       "flow": null,
       "media": null,
@@ -2426,7 +2432,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 4398,
+          "size": 4682,
           "url": "https://github.com/Sohila-Khaled-Abbas/healthcare-analytics-dashboard/blob/main/README.md"
         },
         {
@@ -2443,14 +2449,14 @@
       "tree_sha": "e8f976906bf95da7b03c0f3c2c1f4f813ee58c7c",
       "old_portfolio": true,
       "github": {
-        "description": "Interactive Power BI dashboard for analyzing hospital waitlists, patient demographics, and service trends.",
+        "description": "A Power BI report exploring inpatient and outpatient waiting-list activity, specialties, age profiles, and waiting-time bands for 2018–2021.",
         "updated_at": "2025-01-20T08:32:44Z",
-        "pushed_at": "2024-11-29T18:21:39Z",
+        "pushed_at": "2026-12-14T16:50:16Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "The Healthcare Analytics Dashboard is an interactive Power BI project designed to provide actionable insights into hospital operations. It focuses on analyzing inpatient and outpatient data over a span of four years (2018-2021), combined with specialty mapping to track resource utilization and patient trends.",
-        "readme_sha": "37e0e6ce18df498b64ef21e10f7ba93f37297f2c",
-        "fingerprint": "2024-11-29T18:21:39Z"
+        "readme_excerpt": "A descriptive Power BI analysis of inpatient and outpatient waiting-list activity, specialties, age profiles, and waiting-time bands across 2018–2021. It does not establish causes or clinical outcomes.",
+        "readme_sha": "85f552f824f610271c14d0a3aa82f1abadc9fc3a",
+        "fingerprint": "2026-12-14T16:50:16Z"
       }
     },
     {
@@ -2723,12 +2729,12 @@
       "github": {
         "description": "Explore cinema trends with the IMDB Top 250 Movies Dashboard, a Power BI project that visualizes movie ratings, distributions, and top-performing films. The dashboard uses interactive visualizations, advanced DAX measures, and a clean design to deliver actionable insights. Perfect for movie enthusiasts and data professionals alike.",
         "updated_at": "2024-12-04T18:17:46Z",
-        "pushed_at": "2024-12-04T18:17:42Z",
+        "pushed_at": "2026-12-14T16:08:33Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "This Power BI project showcases an interactive dashboard that visualizes insights from the IMDB Top 250 Movies List. The dashboard provides an in-depth look at trends in movie ratings across different decades, highlights top-rated movies, and breaks down movie distributions based on rating ranges. By using dynamic measures and engaging visuals, this project aims to provide data-driven insights into the world of cinema.",
         "readme_sha": "517a6e6292191759577473e81b9aebecc2af4561",
-        "fingerprint": "2024-12-04T18:17:42Z"
+        "fingerprint": "2026-12-14T16:08:33Z"
       }
     },
     {
@@ -4471,12 +4477,12 @@
       "github": {
         "description": "This project is an implementation of exploratory data analysis (EDA) techniques in Python, inspired by Mustafa Othman's YouTube tutorial. It focuses on analyzing employee salary data to uncover trends and insights.",
         "updated_at": "2024-12-18T20:08:45Z",
-        "pushed_at": "2024-12-18T20:08:41Z",
+        "pushed_at": "2026-12-14T16:08:37Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "This project demonstrates an exploratory data analysis (EDA) on a dataset of employee salaries, showcasing techniques such as data cleaning, analysis, and visualization in Python. It serves as an implementation of a tutorial by Mustafa Othman on YouTube.",
         "readme_sha": "c75698163801f349744eb51dfab380faafb29086",
-        "fingerprint": "2024-12-18T20:08:41Z"
+        "fingerprint": "2026-12-14T16:08:37Z"
       }
     },
     {
@@ -4976,10 +4982,11 @@
         "NumPy"
       ],
       "methods": [
-        "Utilized Python scripts to pull daily marketing campaign data from multiple social media platforms via APIs.",
-        "Cleaned and normalized campaign names, spending metrics, impressions, clicks, and conversions across platforms.",
-        "Designed a multi-channel attribution model in Power BI, writing DAX measures for Cost Per Click (CPC), Customer Acquisition Cost (CAC), and Return on Ad Spend (ROAS).",
-        "Created visual comparison views allowing direct side-by-side performance analysis of campaigns."
+        "Loaded the local Social_Media_Advertising.csv dataset in a Python notebook and inspected row structure, field types, and missing values.",
+        "Prepared the acquisition-cost field, parsed campaign dates, and converted ROI values for exploration.",
+        "Derived Total_Spend as Acquisition_Cost multiplied by Clicks; confirm the source field definition before interpreting this as actual spend.",
+        "Compared campaign, channel, audience, conversion-rate, and ROI patterns in Python visuals and Power BI report views.",
+        "Treated the work as a portfolio exercise: results are dataset-specific and do not verify performance for a real advertiser."
       ],
       "flow": null,
       "media": null,
@@ -4988,7 +4995,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 5124,
+          "size": 3911,
           "url": "https://github.com/Sohila-Khaled-Abbas/Social-Media-Advertising-Dashboard/blob/main/README.md"
         },
         {
@@ -5010,14 +5017,14 @@
       "tree_sha": "07e53cb45c0ab6bdc375c2904fc01d7f4296506e",
       "old_portfolio": true,
       "github": {
-        "description": "",
-        "updated_at": "2025-01-13T12:35:08Z",
-        "pushed_at": "2025-01-13T12:35:04Z",
+        "description": "A Python notebook and Power BI report exploring campaign, channel, audience, conversion, and ROI patterns.",
+        "updated_at": "2026-12-14T22:15:23Z",
+        "pushed_at": "2026-12-14T16:09:21Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This repository contains a comprehensive Power BI dashboard for analyzing social media advertising campaigns. It includes data cleaning with Python, exploratory visualizations, and a multi-page Power BI dashboard focusing on campaign performance, audience engagement, and channel effectiveness. The dashboard is designed to analyze campaign performance, audience engagement, and channel effectiveness based on data from January 2022 to December 2022. It provides actionable insights for marketers, analysts, and decision-makers to optimize advertisin",
-        "readme_sha": "b694467e42014cb62fb965fe394e9eee06f3a973",
-        "fingerprint": "2025-01-13T12:35:04Z"
+        "readme_excerpt": "A Python notebook and Power BI report for exploring campaign, channel, audience, conversion, and ROI patterns. Confirm acquisition-cost definitions before interpreting derived spend.",
+        "readme_sha": "d8b63dba7a62046588b22c1b2fa93da783e40e24",
+        "fingerprint": "2026-12-14T16:09:21Z"
       }
     },
     {
@@ -5353,12 +5360,12 @@
       "github": {
         "description": "This project integrates Python and Power BI to analyze a startup's store expansion performance. It features a 5-page interactive dashboard covering revenue, ROI, marketing efficiency, and detailed store-level insights. Includes data, visuals, and a full PDF report.",
         "updated_at": "2024-12-30T13:13:52Z",
-        "pushed_at": "2024-12-30T13:13:49Z",
+        "pushed_at": "2026-12-14T16:08:40Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "This project analyzes the performance of a startup's store expansion across regions in the United States. Using Python & Power BI, the dashboard provides key insights into revenue, marketing efficiency, and store performance.",
         "readme_sha": "1522cf8b18a0d52ed2cc9c30e5a1b2f34d6d23b4",
-        "fingerprint": "2024-12-30T13:13:49Z"
+        "fingerprint": "2026-12-14T16:08:40Z"
       }
     },
     {

@@ -4,7 +4,7 @@
 // Content remains visible when motion is reduced or IntersectionObserver is unavailable.
 const revealPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 const revealTargets = [...document.querySelectorAll(
-  '.editorial-hero-copy, .editorial-hero-visual, .editorial-service-list > li, .editorial-case-card, .studio-spotlight-grid > .studio-project-card, .latest-project-card, .editorial-method-grid > article, .editorial-experience-item, .editorial-contact-section'
+  '.editorial-hero-copy, .editorial-hero-visual, .editorial-service-list > li, .editorial-case-card, .studio-spotlight-grid > .studio-project-card, .latest-project-card, .dashboard-card, .editorial-method-grid > article, .editorial-experience-item, .editorial-contact-section'
 )];
 let revealObserver;
 function syncPortfolioReveal() {
@@ -86,7 +86,7 @@ if (reportQuery) {
       button.classList.toggle('active', active);
       button.setAttribute('aria-pressed', String(active));
     });
-    document.querySelector('#dashboard-status').textContent = `Showing ${count} of ${cards.length} reporting projects`;
+    document.querySelector('#dashboard-status').textContent = `Showing ${count} of ${cards.length} projects`;
     document.querySelector('#dashboard-empty').hidden = count !== 0;
     if (updateUrl) {
       const p = new URLSearchParams();
