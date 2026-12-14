@@ -1169,3 +1169,5 @@ html[data-theme=dark]{
 @media(max-width:720px){.dashboard-workflow-preview{min-height:230px;aspect-ratio:auto}.dashboard-workflow-preview li{font-size:.76rem}}
 @media(prefers-reduced-motion:no-preference){.dashboard-card{transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}.dashboard-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--brand) 42%,var(--line));box-shadow:var(--shadow)}}
 @media(prefers-reduced-motion:reduce){.dashboard-card,.dashboard-card:hover{transform:none!important;transition:none!important}}
+
+.business-inquiry-anchor{display:block;height:0;scroll-margin-top:7rem}

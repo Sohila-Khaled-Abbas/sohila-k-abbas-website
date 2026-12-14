@@ -19,6 +19,7 @@ export function about(profile){
 
 export function publicProjectInquiry(profile){
  return `<section id="contact-inquiry" class="wrap page-section business-inquiry-section contact-inquiry-section" aria-labelledby="contact-inquiry-title">
+  <span id="business-inquiry" class="business-inquiry-anchor" aria-hidden="true"></span>
   <div class="public-inquiry-layout"><div class="public-inquiry-main">
    <span class="eyebrow">PROJECT INQUIRY / CONTACT FORM</span><h2 id="contact-inquiry-title">Tell me about the<br><em>work you have in mind.</em></h2>
    <p class="public-inquiry-lead">Share the question, the data or tools involved, and the outcome you are working towards. You do not need a business verification invitation to get in touch.</p>
