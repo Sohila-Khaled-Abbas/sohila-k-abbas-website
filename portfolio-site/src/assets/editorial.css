@@ -675,3 +675,16 @@ h1 em,h2 em,h3 em,h4 em{font-family:"Cormorant Garamond",Georgia,"Times New Roma
 .dashboard-live-preview .report-embed-shell:has(iframe){
  min-height:0;
 }
+
+/* Freelance BI services: make the work and next step easy to scan. */
+.editorial-service-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0}
+.editorial-service-list li{display:flex;flex-direction:column;gap:.35rem;padding:.1rem 1rem;border-left:1px solid var(--line)}
+.editorial-service-list li:first-child{border-left:0;padding-left:0}
+.editorial-service-list strong{color:var(--ink);font-size:.9rem;line-height:1.4}
+.editorial-service-list span{max-width:34ch;color:var(--muted);font-size:.82rem;line-height:1.55}
+#business-inquiry{scroll-margin-top:6rem}
+@media(max-width:760px){
+  .editorial-service-list{grid-template-columns:1fr;gap:.8rem}
+  .editorial-service-list li,.editorial-service-list li:first-child{border:0;border-top:1px solid var(--line);padding:.75rem 0 0}
+  .editorial-service-list li:first-child{border-top:0;padding-top:0}
+}
