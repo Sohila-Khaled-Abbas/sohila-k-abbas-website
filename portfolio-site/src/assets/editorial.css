@@ -1087,3 +1087,20 @@ html[data-theme=dark]{
   .editorial-service-list li:hover{transform:none}
   .editorial-case-card:hover .editorial-case-visual img,.studio-project-card:hover .project-visual img{transform:none}
 }
+
+/* Hero layout guardrails: keep the headline intentional and the report preview contained. */
+.editorial-hero h1{max-width:none;font-size:clamp(3.4rem,5.8vw,5.8rem);line-height:.96}
+.editorial-hero h1 .hero-title-line{white-space:nowrap}
+.hero-report-card>img{width:100%;height:clamp(135px,17vw,200px)!important;max-height:200px;aspect-ratio:16/10;object-fit:cover;object-position:50% 15%}
+@media(max-width:800px){
+  .editorial-hero h1{font-size:clamp(2.7rem,6.8vw,3.7rem)}
+  .hero-report-card>img{height:clamp(130px,20vw,180px)!important}
+}
+@media(max-width:650px){
+  .editorial-hero h1{max-width:none;font-size:clamp(2.8rem,12.4vw,4.2rem)}
+  .hero-report-card>img{height:clamp(130px,42vw,185px)!important}
+}
+
+@media(max-width:370px){
+  .editorial-hero h1{font-size:clamp(2.55rem,12vw,3rem)}
+}
