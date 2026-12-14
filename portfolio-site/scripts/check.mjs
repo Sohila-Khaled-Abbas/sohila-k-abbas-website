@@ -211,8 +211,8 @@ assert(howIWorkCss.includes('.how-i-work-inquiry .public-inquiry-layout .inquiry
 const inquiryTemplate=await fs.readFile(path.join(root,'scripts/business-inquiry-template.mjs'),'utf8');
 assert(inquiryTemplate.includes('id="simple-project-inquiry"')&&inquiryTemplate.includes('id="project-brief"'),'Keep existing public and invitation-only form templates in the codebase.');
 const contactHtml=documents.get(path.join(out,'contact/index.html'));
-assert(contactHtml.includes('CONTACT / REMOTE ROLE OPPORTUNITIES')&&contactHtml.includes('href="/resume/"'),'Contact page must prioritize recruiter conversations and the resume.');
-assert(contactHtml.includes('href="/contact/#simple-project-inquiry"')&&contactHtml.includes('Email about a role or project'),'Contact page must direct role inquiries to the real Contact form anchor.');
+assert(contactHtml.includes('FREELANCE BI / PROJECT INQUIRIES')&&contactHtml.includes('href="/resume/"')&&contactHtml.includes('View resume'),'Contact page must explain the freelance inquiry path and link to the resume.');
+assert(contactHtml.includes('href="/contact/#business-inquiry"')&&contactHtml.includes('id="simple-project-inquiry"')&&contactHtml.includes('PROJECT INQUIRY / CONTACT FORM'),'Contact page must link to its project inquiry form.');
 for(const html of documents.values())assert(!html.includes('href="/services/#business-inquiry"'),'Generated pages must not link to the removed Services inquiry anchor.');
 for(const html of documents.values())assert(!/href="\/services\/#service-\d+"/.test(html),'Generated pages must not link to retired service-card anchors.');
 assert(contactHtml.includes('id="simple-project-inquiry" class="public-project-inquiry-form" method="post" action="/contact/"'),'Keep the working public contact form on the Contact page.');
