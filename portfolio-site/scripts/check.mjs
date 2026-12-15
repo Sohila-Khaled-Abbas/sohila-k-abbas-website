@@ -293,7 +293,7 @@ assert(wuzzufHtml.includes('Salary data is incomplete'),'Wuzzuf story must state
 const resumeHtml=documents.get(path.join(out,'resume/index.html'));
 assert(resumeHtml&&resumeHtml.includes('Print / save as PDF'),'Public resume route must offer browser print/save.');
 assert(resumeHtml.includes(profile.email)&&resumeHtml.includes(profile.linkedin)&&resumeHtml.includes(profile.github),'Resume must retain approved professional contact links.');
-assert(resumeHtml.includes('Open to remote employee roles'),'Resume must indicate target work arrangement.');
+assert(resumeHtml.includes('Available for remote freelance BI projects'),'Resume must indicate freelance project availability.');
 const dashboardHtml=documents.get(path.join(out,'dashboards/index.html'));
 const dashboardCards=[...dashboardHtml.matchAll(/<article class="dashboard-card/g)];
 assert.equal(dashboardCards.length,reports.length+1,'Dashboard gallery must contain the visible reports and one source-only workflow');
