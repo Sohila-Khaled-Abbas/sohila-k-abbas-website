@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-15",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -155,7 +155,7 @@
       "live": null,
       "presentation": null,
       "files": [],
-      "readme": "https://github.com/Sohila-Khaled-Abbas/Airbnb_Athens_Analysis",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/Airbnb_Athens_Analysis/blob/main/README.md",
       "source": "https://github.com/Sohila-Khaled-Abbas/Airbnb_Athens_Analysis",
       "empty": true,
       "file_count": 0,
@@ -164,12 +164,12 @@
       "github": {
         "description": "A production analytics project across the complete data lifecycle: ingestion, warehousing, transformation, profiling, and storytelling. Using Airbnb Athens data (September 2025 snapshot with 26,900+ listings).",
         "updated_at": "2026-01-08T18:52:24Z",
-        "pushed_at": "2026-01-08T18:52:24Z",
+        "pushed_at": "2026-12-14T16:22:47Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "",
-        "readme_sha": null,
-        "fingerprint": "2026-01-08T18:52:24Z"
+        "readme_excerpt": "Project scaffold for an end-to-end analytics workflow covering data ingestion, warehousing, transformation, profiling, and reporting for an Athens Airbnb dataset.",
+        "readme_sha": "3a23e07f236f23235f880045a4c98024a326992e",
+        "fingerprint": "2026-12-14T16:22:47Z"
       }
     },
     {
@@ -236,12 +236,12 @@
       "github": {
         "description": "",
         "updated_at": "2025-08-05T21:10:17Z",
-        "pushed_at": "2025-08-05T21:10:14Z",
+        "pushed_at": "2026-12-14T16:14:45Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "An end-to-end data analytics project using PySpark, PostgreSQL, Power BI, and ML to analyze and predict Airbnb activity in Amsterdam.",
-        "readme_sha": "3f34f11f1b5be779b223f1355a3115259f8eb166",
-        "fingerprint": "2025-08-05T21:10:14Z"
+        "readme_excerpt": "A learning project for cleaning Airbnb listing data, loading PostgreSQL, and exploring clustering and price prediction with Spark.",
+        "readme_sha": "ee6a5ac50e47aef15d785fc699749dda23ccd99f",
+        "fingerprint": "2026-12-14T16:14:45Z"
       }
     },
     {
@@ -856,12 +856,12 @@
       "github": {
         "description": "This project demonstrates a full end-to-end data analytics pipeline: from raw e-commerce customer data → ETL → clustering → star schema → advanced SQL (CTEs & window functions) → Power BI storytelling dashboard → interactive Streamlit web app → secure Flask REST API. ",
         "updated_at": "2025-06-24T17:23:19Z",
-        "pushed_at": "2025-06-24T17:23:15Z",
+        "pushed_at": "2026-12-14T16:09:28Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "A complete, production-ready analytics project to segment customers, discover actionable clusters, and deliver insights through Power BI, a Streamlit web app, and a Flask REST API — all powered by an advanced PostgreSQL backend with CTEs and window functions.",
-        "readme_sha": "355eb62eee8ee58bd4234dc9b234d18e46b96135",
-        "fingerprint": "2025-06-24T17:23:15Z"
+        "readme_excerpt": "A compact analytics pipeline combining Python, PostgreSQL, K-Means, SQL analytics, and Streamlit.",
+        "readme_sha": "a60d0b40291a7295b1de0a048de051ee692d5f55",
+        "fingerprint": "2026-12-14T16:09:28Z"
       }
     },
     {
@@ -1311,12 +1311,12 @@
       "github": {
         "description": "Workshop Codespaces",
         "updated_at": "2025-12-23T16:27:41Z",
-        "pushed_at": "2025-12-23T16:27:38Z",
+        "pushed_at": "2026-12-14T16:24:45Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "A hands-on workshop for learning Docker containerization and deployment practices.",
-        "readme_sha": "a8c5be95817953f58ba9ef9a23f443ba37894f03",
-        "fingerprint": "2025-12-23T16:27:38Z"
+        "readme_excerpt": "Hands-on containerized data tooling, with a PostgreSQL and pgAdmin environment for a chunked NYC Yellow Taxi ingestion pipeline.",
+        "readme_sha": "93d3fea1106a05f64e4618ee55701525d745e181",
+        "fingerprint": "2026-12-14T16:24:45Z"
       }
     },
     {
@@ -1518,12 +1518,12 @@
       "github": {
         "description": "Power BI dashboard analyzing emergency room data to improve decision-making. Features advanced DAX measures, insights into patient satisfaction, visit trends, and demographics. Includes interactive design with slicers and drill-throughs. Inspired by Abdelytics and Wecare designs, with PBIX, CSV, and documentation files.",
         "updated_at": "2024-12-02T12:02:27Z",
-        "pushed_at": "2024-12-02T12:02:24Z",
+        "pushed_at": "2026-12-14T16:08:30Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "An interactive Power BI dashboard analyzing emergency room data to provide actionable insights for healthcare professionals.",
-        "readme_sha": "38502b2fe1d2286440b526616a986f634a2e4237",
-        "fingerprint": "2024-12-02T12:02:24Z"
+        "readme_excerpt": "A Power BI case study exploring emergency department activity, patient experience, and visit patterns.",
+        "readme_sha": "a41391c9bd9346455f005dc494e2141f2a2397f5",
+        "fingerprint": "2026-12-14T16:08:30Z"
       }
     },
     {
@@ -2440,12 +2440,12 @@
       "github": {
         "description": "Interactive Power BI dashboard for analyzing hospital waitlists, patient demographics, and service trends.",
         "updated_at": "2025-01-20T08:32:44Z",
-        "pushed_at": "2024-11-29T18:21:39Z",
+        "pushed_at": "2026-12-14T16:50:16Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "The Healthcare Analytics Dashboard is an interactive Power BI project designed to provide actionable insights into hospital operations. It focuses on analyzing inpatient and outpatient data over a span of four years (2018-2021), combined with specialty mapping to track resource utilization and patient trends.",
-        "readme_sha": "37e0e6ce18df498b64ef21e10f7ba93f37297f2c",
-        "fingerprint": "2024-11-29T18:21:39Z"
+        "readme_excerpt": "A Power BI analysis of inpatient and outpatient waiting-list activity, specialty mix, age profiles, and waiting-time bands across 2018–2021.",
+        "readme_sha": "85f552f824f610271c14d0a3aa82f1abadc9fc3a",
+        "fingerprint": "2026-12-14T16:50:16Z"
       }
     },
     {
@@ -2718,12 +2718,12 @@
       "github": {
         "description": "Explore cinema trends with the IMDB Top 250 Movies Dashboard, a Power BI project that visualizes movie ratings, distributions, and top-performing films. The dashboard uses interactive visualizations, advanced DAX measures, and a clean design to deliver actionable insights. Perfect for movie enthusiasts and data professionals alike.",
         "updated_at": "2024-12-04T18:17:46Z",
-        "pushed_at": "2024-12-04T18:17:42Z",
+        "pushed_at": "2026-12-14T16:08:33Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This Power BI project showcases an interactive dashboard that visualizes insights from the IMDB Top 250 Movies List. The dashboard provides an in-depth look at trends in movie ratings across different decades, highlights top-rated movies, and breaks down movie distributions based on rating ranges. By using dynamic measures and engaging visuals, this project aims to provide data-driven insights into the world of cinema.",
-        "readme_sha": "517a6e6292191759577473e81b9aebecc2af4561",
-        "fingerprint": "2024-12-04T18:17:42Z"
+        "readme_excerpt": "An interactive Power BI exploration of movie ratings, release decades, and ranked titles.",
+        "readme_sha": "3ed44808b821b621522d880230f8377314c39187",
+        "fingerprint": "2026-12-14T16:08:33Z"
       }
     },
     {
@@ -3118,12 +3118,12 @@
       "github": {
         "description": "This project explains how data engineering and analytics enable smarter campaign investments. Optimizing marketing spend requires reliable, well-modeled data. We build an end-to-end pipeline from raw campaign data to executive insights, leading to faster decisions, higher ROI, and clearer accountability.",
         "updated_at": "2026-03-24T04:22:00Z",
-        "pushed_at": "2026-01-16T14:38:53Z",
+        "pushed_at": "2026-12-14T16:24:36Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "[](LICENSE) [](https://www.python.org/) [](https://powerbi.microsoft.com/) [](https://www.tableau.com/)",
-        "readme_sha": "0fc4d6871c05aa04f8bcdacf1decb191af4db3d0",
-        "fingerprint": "2026-01-16T14:38:53Z"
+        "readme_excerpt": "A guided marketing-analytics case study with AI mentoring materials, Python preparation, and a PostgreSQL Bronze–Silver–Gold workflow.",
+        "readme_sha": "e378ee7aa38e6a71fdbc323fff4eb623a54afe3b",
+        "fingerprint": "2026-12-14T16:24:36Z"
       }
     },
     {
@@ -3163,8 +3163,8 @@
     },
     {
       "repo": "MaxAB_B2B_Retail_Wallet_Optimization",
-      "title": "MaxAB Wallet Recharge Optimization: Databricks & Power BI",
-      "summary": "This project audits the operational efficiency and financial viability of wallet recharge mechanisms for MaxAB, a B2B retail platform. By ingesting raw operational logs and transaction data into a Databricks Lakehouse, this pipeline cleans, models, and serves data to a Power BI semantic model. The final dashboards provide actionable insights into agent logistics (transit vs. transaction times) and cost optimization (digital vs. manual recharge channels).",
+      "title": "B2B Retail Wallet Economics — Analytics Scenario",
+      "summary": "A Databricks SQL portfolio exercise exploring retailer activity, wallet transactions, collection operations, and cost assumptions.",
       "technologies": [],
       "methods": [],
       "flow": null,
@@ -3174,7 +3174,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 4660,
+          "size": 4821,
           "url": "https://github.com/Sohila-Khaled-Abbas/MaxAB_B2B_Retail_Wallet_Optimization/blob/main/README.md"
         }
       ],
@@ -3186,12 +3186,12 @@
       "github": {
         "description": "",
         "updated_at": "2026-02-25T22:39:26Z",
-        "pushed_at": "2026-02-25T22:39:22Z",
+        "pushed_at": "2026-12-14T16:19:12Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This project audits the operational efficiency and financial viability of wallet recharge mechanisms for MaxAB, a B2B retail platform. By ingesting raw operational logs and transaction data into a Databricks Lakehouse, this pipeline cleans, models, and serves data to a Power BI semantic model. The final dashboards provide actionable insights into agent logistics (transit vs. transaction times) and cost optimization (digital vs. manual recharge channels).",
-        "readme_sha": "262492d183e3072cfe5ccde05e2ca9ef1c1e0d3c",
-        "fingerprint": "2026-02-25T22:39:22Z"
+        "readme_excerpt": "A Databricks SQL portfolio exercise exploring retailer activity, wallet transactions, collection operations, and cost assumptions.",
+        "readme_sha": "efb25e544fda7e24542f86e72513a6bf9021fece",
+        "fingerprint": "2026-12-14T16:19:12Z"
       }
     },
     {
@@ -4278,12 +4278,12 @@
       "github": {
         "description": "This repository contains the code and assets for my personal portfolio website. It serves as a professional hub where visitors can explore my data analysis projects, skills, and get in touch with me. The site is built using HTML, CSS, and JavaScript, offering a clean and interactive user experience.",
         "updated_at": "2025-03-15T15:02:08Z",
-        "pushed_at": "2025-03-15T15:02:05Z",
+        "pushed_at": "2026-12-14T16:09:23Z",
         "homepage": "https://sohila-khaled-abbas.github.io/Portfolio/",
         "default_branch": "main",
-        "readme_excerpt": "Welcome to the official repository for Sohila Khaled Abbas' Portfolio Website. This website showcases my work as a Data Analyst, including my skills, projects, and the value I bring to organizations through data visualization, analytics, and automated reporting.",
-        "readme_sha": "7f90f29122515d9ca375196d8f5838f648fbca44",
-        "fingerprint": "2025-03-15T15:02:05Z"
+        "readme_excerpt": "An earlier static HTML portfolio implementation, preserved as a reference to a previous version of the site.",
+        "readme_sha": "4889c70ad78a683cd69f48fb5ab049dab6639d6a",
+        "fingerprint": "2026-12-14T16:09:23Z"
       }
     },
     {
@@ -4466,12 +4466,12 @@
       "github": {
         "description": "This project is an implementation of exploratory data analysis (EDA) techniques in Python, inspired by Mustafa Othman's YouTube tutorial. It focuses on analyzing employee salary data to uncover trends and insights.",
         "updated_at": "2024-12-18T20:08:45Z",
-        "pushed_at": "2024-12-18T20:08:41Z",
+        "pushed_at": "2026-12-14T16:08:37Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This project demonstrates an exploratory data analysis (EDA) on a dataset of employee salaries, showcasing techniques such as data cleaning, analysis, and visualization in Python. It serves as an implementation of a tutorial by Mustafa Othman on YouTube.",
-        "readme_sha": "c75698163801f349744eb51dfab380faafb29086",
-        "fingerprint": "2024-12-18T20:08:41Z"
+        "readme_excerpt": "A Jupyter Notebook study of salary data using Python, Pandas, and exploratory analysis.",
+        "readme_sha": "7dfe08c1291b1bdf653a139e3be8cb4eb1a7291f",
+        "fingerprint": "2026-12-14T16:08:37Z"
       }
     },
     {
@@ -5005,14 +5005,14 @@
       "tree_sha": "07e53cb45c0ab6bdc375c2904fc01d7f4296506e",
       "old_portfolio": true,
       "github": {
-        "description": "",
-        "updated_at": "2025-01-13T12:35:08Z",
-        "pushed_at": "2025-01-13T12:35:04Z",
+        "description": "A Python notebook and Power BI report for exploring campaign, channel, audience, and conversion performance.",
+        "updated_at": "2026-12-14T22:15:23Z",
+        "pushed_at": "2026-12-14T16:09:21Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This repository contains a comprehensive Power BI dashboard for analyzing social media advertising campaigns. It includes data cleaning with Python, exploratory visualizations, and a multi-page Power BI dashboard focusing on campaign performance, audience engagement, and channel effectiveness. The dashboard is designed to analyze campaign performance, audience engagement, and channel effectiveness based on data from January 2022 to December 2022. It provides actionable insights for marketers, analysts, and decision-makers to optimize advertisin",
-        "readme_sha": "b694467e42014cb62fb965fe394e9eee06f3a973",
-        "fingerprint": "2025-01-13T12:35:04Z"
+        "readme_excerpt": "A Python notebook and Power BI report for exploring campaign, channel, audience, and conversion performance.",
+        "readme_sha": "d8b63dba7a62046588b22c1b2fa93da783e40e24",
+        "fingerprint": "2026-12-14T16:09:21Z"
       }
     },
     {
@@ -5147,12 +5147,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-13T17:36:30Z",
+        "pushed_at": "2026-12-15T00:23:01Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-13T17:36:30Z"
+        "fingerprint": "2026-12-15T00:23:01Z"
       }
     },
     {
@@ -5225,12 +5225,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-13T16:09:17Z",
+        "pushed_at": "2026-12-14T17:38:27Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-13T16:09:17Z"
+        "fingerprint": "2026-12-14T17:38:27Z"
       }
     },
     {
@@ -5348,12 +5348,12 @@
       "github": {
         "description": "This project integrates Python and Power BI to analyze a startup's store expansion performance. It features a 5-page interactive dashboard covering revenue, ROI, marketing efficiency, and detailed store-level insights. Includes data, visuals, and a full PDF report.",
         "updated_at": "2024-12-30T13:13:52Z",
-        "pushed_at": "2024-12-30T13:13:49Z",
+        "pushed_at": "2026-12-14T16:08:40Z",
         "homepage": null,
         "default_branch": "main",
-        "readme_excerpt": "This project analyzes the performance of a startup's store expansion across regions in the United States. Using Python & Power BI, the dashboard provides key insights into revenue, marketing efficiency, and store performance.",
-        "readme_sha": "1522cf8b18a0d52ed2cc9c30e5a1b2f34d6d23b4",
-        "fingerprint": "2024-12-30T13:13:49Z"
+        "readme_excerpt": "A Python and Power BI case study exploring store expansion, revenue, marketing investment, and regional performance.",
+        "readme_sha": "cfde289e055885762a09ce7b446b260424f3ceb1",
+        "fingerprint": "2026-12-14T16:08:40Z"
       }
     },
     {
