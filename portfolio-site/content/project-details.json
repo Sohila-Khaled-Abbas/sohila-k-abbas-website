@@ -4350,12 +4350,12 @@
       "github": {
         "description": "Comprehensive learning repository and documentation hub for the 81-lecture Microsoft Power BI Data Analysis Diploma by Eng. Essam Elsayed (MCT). Includes organized datasets, Power Query M code cheatsheet, and real-world case studies.",
         "updated_at": "2026-11-11T21:57:16Z",
-        "pushed_at": "2026-12-13T21:14:04Z",
+        "pushed_at": "2026-12-16T16:58:39Z",
         "homepage": "https://www.youtube.com/playlist?list=PLkYJ59mAhUsMbZQ4AmBmGt0EEyrTrg5mX",
         "default_branch": "main",
         "readme_excerpt": "[](https://www.youtube.com/@EssamMCT) [](CURRICULUM.md) [](https://powerbi.microsoft.com/desktop/) [](MLANGUAGECHEATSHEET.md)",
         "readme_sha": "04d0d1f42eb0b60205d7b025252cf0bb983e2158",
-        "fingerprint": "2026-12-13T21:14:04Z"
+        "fingerprint": "2026-12-16T16:58:39Z"
       },
       "auto_generated": false,
       "featured": true
@@ -5147,12 +5147,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-16T01:08:51Z",
+        "pushed_at": "2026-12-16T12:21:53Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-16T01:08:51Z"
+        "fingerprint": "2026-12-16T12:21:53Z"
       }
     },
     {
@@ -5225,12 +5225,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-15T21:48:31Z",
+        "pushed_at": "2026-12-16T13:33:14Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-15T21:48:31Z"
+        "fingerprint": "2026-12-16T13:33:14Z"
       }
     },
     {
