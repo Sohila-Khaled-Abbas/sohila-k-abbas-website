@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -359,12 +359,12 @@
       "github": {
         "description": "An end-to-end data engineering and analytics project analyzing historical Apple Inc. (AAPL) stock market data up to the present day, to extract actionable business insights and investment strategies.",
         "updated_at": "2026-11-12T03:44:33Z",
-        "pushed_at": "2026-12-16T09:43:37Z",
+        "pushed_at": "2026-12-17T02:05:03Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An end-to-end financial analytics and data engineering system spanning 1980–present.",
         "readme_sha": "3e47085f3649438762949859c956db40b1f6caf7",
-        "fingerprint": "2026-12-16T09:43:37Z"
+        "fingerprint": "2026-12-17T02:05:03Z"
       }
     },
     {
@@ -5147,12 +5147,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-16T12:21:53Z",
+        "pushed_at": "2026-12-16T21:42:29Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-16T12:21:53Z"
+        "fingerprint": "2026-12-16T21:42:29Z"
       }
     },
     {
