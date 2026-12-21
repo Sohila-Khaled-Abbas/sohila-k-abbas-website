@@ -1048,6 +1048,41 @@
       }
     },
     {
+      "repo": "dawaya_project_sql",
+      "title": "Dawaya Pharmacy — Data Modernization & Analytics Engagement",
+      "summary": "A relational rebuild of Dawaya Pharmacy's flat-file sales operation in PostgreSQL, delivered as part of the Nile Gigs Studio engagement for Tarek El-Sayed, VP of Operations.",
+      "technologies": [
+        "PLpgSQL"
+      ],
+      "methods": [],
+      "flow": null,
+      "media": null,
+      "live": null,
+      "presentation": null,
+      "files": [
+        {
+          "path": "README.md",
+          "size": 8220,
+          "url": "https://github.com/Sohila-Khaled-Abbas/dawaya_project_sql/blob/main/README.md"
+        }
+      ],
+      "empty": false,
+      "source": "https://github.com/Sohila-Khaled-Abbas/dawaya_project_sql",
+      "readme": "https://github.com/Sohila-Khaled-Abbas/dawaya_project_sql/blob/main/README.md",
+      "old_portfolio": false,
+      "auto_generated": true,
+      "github": {
+        "description": "",
+        "updated_at": "2026-12-21T14:31:33Z",
+        "pushed_at": "2026-12-21T14:31:30Z",
+        "homepage": null,
+        "default_branch": "main",
+        "readme_excerpt": "A relational rebuild of Dawaya Pharmacy's flat-file sales operation in PostgreSQL, delivered as part of the Nile Gigs Studio engagement for Tarek El-Sayed, VP of Operations.",
+        "readme_sha": "8c82ef086f1465170f070dabb1b844152f7dfbbc",
+        "fingerprint": "2026-12-21T14:31:30Z"
+      }
+    },
+    {
       "repo": "dawaya-ab-forecast",
       "title": "Dawaya Pharmacy — Checkout A/B Test & 12-Week Delivery Order Forecast",
       "summary": "Statistical evaluation of Dawaya Pharmacy's 1-page checkout experiment and a 12-week daily and branch-weekly delivery order forecast (22 Nov 2026 – 13 Feb 2027).",
@@ -5147,12 +5182,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-21T01:15:35Z",
+        "pushed_at": "2026-12-21T07:18:30Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-21T01:15:35Z"
+        "fingerprint": "2026-12-21T07:18:30Z"
       }
     },
     {
@@ -5225,12 +5260,12 @@
       "github": {
         "description": "Config files for my GitHub profile.",
         "updated_at": "2026-11-12T10:46:59Z",
-        "pushed_at": "2026-12-20T08:19:59Z",
+        "pushed_at": "2026-12-21T09:06:12Z",
         "homepage": "https://github.com/Sohila-Khaled-Abbas",
         "default_branch": "main",
         "readme_excerpt": "Nearly 2 years building BI solutions · Power BI dashboards · Reporting · Analytics projects",
         "readme_sha": "835ed0db513434d9c3012bfc4de569b38c8f781a",
-        "fingerprint": "2026-12-20T08:19:59Z"
+        "fingerprint": "2026-12-21T09:06:12Z"
       }
     },
     {
