@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-23",
+  "checked_on": "2026-12-24",
   "legacy_source": "https://sohila-k-abbas-website.web.app/",
   "home_sections": {
     "featured": [
@@ -359,12 +359,12 @@
       "github": {
         "description": "An end-to-end data engineering and analytics project analyzing historical Apple Inc. (AAPL) stock market data up to the present day, to extract actionable business insights and investment strategies.",
         "updated_at": "2026-11-12T03:44:33Z",
-        "pushed_at": "2026-12-23T01:59:15Z",
+        "pushed_at": "2026-12-24T02:17:13Z",
         "homepage": null,
         "default_branch": "main",
         "readme_excerpt": "An end-to-end financial analytics and data engineering system spanning 1980–present.",
         "readme_sha": "3e47085f3649438762949859c956db40b1f6caf7",
-        "fingerprint": "2026-12-23T01:59:15Z"
+        "fingerprint": "2026-12-24T02:17:13Z"
       }
     },
     {
@@ -4385,12 +4385,12 @@
       "github": {
         "description": "Comprehensive learning repository and documentation hub for the 81-lecture Microsoft Power BI Data Analysis Diploma by Eng. Essam Elsayed (MCT). Includes organized datasets, Power Query M code cheatsheet, and real-world case studies.",
         "updated_at": "2026-11-11T21:57:16Z",
-        "pushed_at": "2026-12-20T21:22:48Z",
+        "pushed_at": "2026-12-23T22:45:46Z",
         "homepage": "https://www.youtube.com/playlist?list=PLkYJ59mAhUsMbZQ4AmBmGt0EEyrTrg5mX",
         "default_branch": "main",
         "readme_excerpt": "[](https://www.youtube.com/@EssamMCT) [](CURRICULUM.md) [](https://powerbi.microsoft.com/desktop/) [](MLANGUAGECHEATSHEET.md)",
         "readme_sha": "04d0d1f42eb0b60205d7b025252cf0bb983e2158",
-        "fingerprint": "2026-12-20T21:22:48Z"
+        "fingerprint": "2026-12-23T22:45:46Z"
       },
       "auto_generated": false,
       "featured": true
@@ -5182,12 +5182,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-11-24T18:42:08Z",
-        "pushed_at": "2026-12-23T16:36:47Z",
+        "pushed_at": "2026-12-23T21:55:52Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2026-12-23T16:36:47Z"
+        "fingerprint": "2026-12-23T21:55:52Z"
       }
     },
     {
@@ -5330,12 +5330,12 @@
       "github": {
         "description": "This repository serves as an operational codebase and architectural proof of competency for modern Data Engineering & Database Reliability Engineering (DBRE) on Microsoft SQL Server 2022. It is engineered directly from the curriculum of the official ITI / MaharaTech course: Implementing and Developing SQL Server Objects (Course ID: 2305)",
         "updated_at": "2026-11-01T17:43:37Z",
-        "pushed_at": "2026-11-01T17:44:01Z",
+        "pushed_at": "2026-12-24T01:04:51Z",
         "homepage": "https://sohila-khaled-abbas.github.io/sql-server-data-platform/",
         "default_branch": "master",
         "readme_excerpt": "[](https://maharatech.gov.eg/course/view.php?id=2305) [](#) [](#) [](#) [](https://sohila-khaled-abbas.github.io/sql-server-data-platform/)",
         "readme_sha": "e2764ff3dcb62271bf968d958412433d2d0ca274",
-        "fingerprint": "2026-11-01T17:44:01Z"
+        "fingerprint": "2026-12-24T01:04:51Z"
       }
     },
     {
