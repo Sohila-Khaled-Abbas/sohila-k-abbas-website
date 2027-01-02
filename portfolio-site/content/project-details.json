@@ -5135,7 +5135,7 @@
       "files": [
         {
           "path": "README.md",
-          "size": 1420,
+          "size": 2956,
           "url": "https://github.com/Sohila-Khaled-Abbas/sohila-k-abbas-portfolio/blob/main/README.md"
         }
       ],
@@ -5147,12 +5147,12 @@
       "github": {
         "description": "new portfolio",
         "updated_at": "2027-01-02T11:02:22Z",
-        "pushed_at": "2027-01-02T01:20:39Z",
+        "pushed_at": "2027-01-02T17:56:29Z",
         "homepage": "https://sohila-k-abbas-portfolio.vercel.app/",
         "default_branch": "main",
-        "readme_excerpt": "Multi-page portfolio for Sohila Khaled Abbas, freelance data analyst and Power BI developer based in Damietta, Egypt (UTC+2).",
-        "readme_sha": "40c02b3277e6107a89dc47114a1b722b66909ae4",
-        "fingerprint": "2027-01-02T01:20:39Z"
+        "readme_excerpt": "Multi-page portfolio for Sohila Khaled Abbas — BI Developer, Data Analyst, and Analytics Engineer based in Damietta, Egypt (UTC+2), working remotely in English and Arabic.",
+        "readme_sha": "414a272d81670d9ea5ec0bb8b07b1ffc1633ddf2",
+        "fingerprint": "2027-01-02T17:56:29Z"
       }
     },
     {
@@ -5217,12 +5217,12 @@
       "github": {
         "description": "This repository contains the source code for a personal data portfolio website built for Sohila Khaled Abbas — a recognized BI Developer, Data Analytics Engineer, and Top 200 Arabic-Speaking Influencer in data education.",
         "updated_at": "2026-12-29T19:29:50Z",
-        "pushed_at": "2027-01-02T03:28:11Z",
+        "pushed_at": "2027-01-02T11:28:05Z",
         "homepage": "https://sohila-khaled-abbas.vercel.app/",
         "default_branch": "main",
         "readme_excerpt": "Data Analyst & BI Developer | SQL, Python, Power BI, DAX & Power Query | ETL/ELT & Analytics Engineering",
         "readme_sha": "16c85e4db64c08946831796971383efe8ff34842",
-        "fingerprint": "2027-01-02T03:28:11Z"
+        "fingerprint": "2027-01-02T11:28:05Z"
       }
     },
     {
